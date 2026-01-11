@@ -1,0 +1,16 @@
+{
+  "name": "Instagram",
+  "short_name": "Insta",
+  "start_url": "https://www.instagram.com",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
+
